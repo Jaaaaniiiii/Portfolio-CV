@@ -34,9 +34,9 @@
       top: 16px;
       left: 50%;
       transform: translateX(-50%);
-      width: auto;
-      min-width: min(760px, calc(100vw - 32px));
-      max-width: calc(100vw - 32px);
+      width: calc(100vw - 32px);
+      min-width: 0;
+      max-width: 1200px;
       border-radius: 9999px;
       border: 1px solid rgba(255,255,255,0.55);
       background: rgba(255,255,255,0.72);
@@ -411,43 +411,43 @@
 
   <!-- ===== SHARED TOP NAVIGATION (macOS floating pill) ===== -->
   <nav id="global-nav">
-    <div class="px-5 md:px-6 flex justify-between items-center h-14">
+    <div class="px-6 md:px-8 flex justify-between items-center h-16">
 
       <!-- Brand Logo -->
-      <a class="text-[15px] font-semibold text-on-surface cursor-pointer tracking-tight select-none"
+      <a class="text-[17px] font-semibold text-on-surface cursor-pointer tracking-tight select-none"
         onclick="navigateTo('home'); return false;" href="#"
         style="font-family: var(--font-apple); letter-spacing: -0.01em;">
         Janiar Rahma Putri
       </a>
 
       <!-- Desktop Navigation Links -->
-      <div class="hidden lg:flex items-center gap-1">
+      <div class="hidden lg:flex items-center gap-1.5">
         <a id="nav-home"
-          class="px-3 py-1.5 rounded-full text-[13px] font-medium cursor-pointer transition-all duration-200 nav-active"
+          class="px-4 py-2 rounded-full text-[14px] font-medium cursor-pointer transition-all duration-200 nav-active"
           style="font-family: var(--font-apple);"
           onclick="navigateTo('home'); return false;" href="#">Home</a>
         <a id="nav-experience"
-          class="px-3 py-1.5 rounded-full text-[13px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
+          class="px-4 py-2 rounded-full text-[14px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
           style="font-family: var(--font-apple);"
           onclick="navigateTo('experience'); return false;" href="#">Experience</a>
         <a id="nav-projects"
-          class="px-3 py-1.5 rounded-full text-[13px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
+          class="px-4 py-2 rounded-full text-[14px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
           style="font-family: var(--font-apple);"
           onclick="navigateTo('projects'); return false;" href="#">Projects</a>
         <a id="nav-organizations"
-          class="px-3 py-1.5 rounded-full text-[13px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
+          class="px-4 py-2 rounded-full text-[14px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
           style="font-family: var(--font-apple);"
           onclick="navigateTo('organizations'); return false;" href="#">Organizations</a>
         <a id="nav-skills"
-          class="px-3 py-1.5 rounded-full text-[13px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
+          class="px-4 py-2 rounded-full text-[14px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
           style="font-family: var(--font-apple);"
           onclick="navigateTo('skills'); return false;" href="#">Skills</a>
         <a id="nav-certificates"
-          class="px-3 py-1.5 rounded-full text-[13px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
+          class="px-4 py-2 rounded-full text-[14px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
           style="font-family: var(--font-apple);"
           onclick="navigateTo('certificates'); return false;" href="#">Certificates</a>
         <a id="nav-contact"
-          class="px-3 py-1.5 rounded-full text-[13px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
+          class="px-4 py-2 rounded-full text-[14px] font-medium cursor-pointer transition-all duration-200 text-on-surface-variant hover:bg-black/5 hover:text-on-surface nav-inactive"
           style="font-family: var(--font-apple);"
           onclick="navigateTo('contact'); return false;" href="#">Contact</a>
       </div>
@@ -778,6 +778,103 @@
         <p class="font-body-lg text-body-lg text-text-secondary max-w-2xl">Hands-on work across DevOps, cloud security, performance engineering and web development.</p>
       </header>
       <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-min">
+        <article class="glass-panel md:col-span-12 overflow-hidden relative">
+          <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full blur-3xl pointer-events-none" style="background:rgba(0,88,189,0.12);"></div>
+          <div class="absolute -bottom-28 right-0 w-80 h-80 rounded-full blur-3xl pointer-events-none" style="background:rgba(175,82,222,0.10);"></div>
+          <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-gutter p-stack-lg md:p-[48px] items-center">
+            <div class="lg:col-span-7 flex flex-col gap-stack-md">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[12px] font-semibold text-white" style="background:linear-gradient(135deg,#0058bd,#2771df);">
+                  <span class="material-symbols-outlined text-[14px]" style="font-variation-settings:'FILL' 1;">star</span>Featured Project</span>
+                <span class="chip">Robotic Process Automation</span>
+                <span class="chip">Nov – Dec 2026</span>
+              </div>
+              <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface" style="letter-spacing:-0.02em;">KasOtomatis<span class="text-primary"> — </span>Payment Verification &amp; Treasury Recap with Agentic AI</h2>
+              <p class="font-body-lg text-body-lg text-text-secondary leading-relaxed">An automation system that verifies payment proofs for the ANL Laboratory treasury, built as the Robotic Process Automation final project at Telkom University. Transfer receipts are read by AI, validated against the dues rules, and recorded automatically, with the treasurer stepping in only for doubtful cases.</p>
+              <ul class="flex flex-col gap-3 mt-1">
+                <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]" style="font-variation-settings:'FILL' 1;">bolt</span><span class="font-body-md text-body-md text-on-surface"><strong>Real-time lane (n8n + Gemini):</strong> reads amount, date, time and recipient, then checks dues, fines, proof age and duplicates before updating Google Sheets.</span></li>
+                <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]" style="font-variation-settings:'FILL' 1;">how_to_reg</span><span class="font-body-md text-body-md text-on-surface"><strong>Human-in-the-loop via Telegram:</strong> doubtful cases reach the treasurer with four decision buttons, and members are emailed automatically.</span></li>
+                <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]" style="font-variation-settings:'FILL' 1;">event_repeat</span><span class="font-body-md text-body-md text-on-surface"><strong>Monthly batch (UiPath REFramework):</strong> Dispatcher/Performer queue sends reminders to members in arrears and a balance reconciliation report to the treasurer.</span></li>
+              </ul>
+              <div class="flex flex-wrap items-center gap-4 mt-2">
+                <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)]">
+                  <span class="text-[28px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">15</span>
+                  <span class="font-body-sm text-body-sm text-text-secondary leading-tight">end-to-end test scenarios<br>passed, incl. safe AI fallback</span>
+                </div>
+                <a href="https://www.linkedin.com/in/janiarrahmaputri/details/projects/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:bg-surface-tint transition-all duration-300">View on LinkedIn <span class="material-symbols-outlined text-[18px]">arrow_outward</span></a>
+              </div>
+              <div class="flex flex-wrap gap-2 mt-1"><span class="chip">n8n</span><span class="chip">Google Gemini API</span><span class="chip">Telegram Bot API</span><span class="chip">Google Sheets / Forms</span><span class="chip">Gmail</span><span class="chip">UiPath Studio</span><span class="chip">UiPath Orchestrator</span></div>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="rounded-[28px] p-5 md:p-6 border border-white shadow-[0_8px_40px_rgba(0,88,189,0.10)]" style="background:linear-gradient(160deg,rgba(234,242,255,0.95) 0%,rgba(255,255,255,0.9) 55%,rgba(243,232,255,0.8) 100%);">
+                <div class="flex items-center gap-2 mb-4">
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#FF5F57]"></span><span class="w-2.5 h-2.5 rounded-full bg-[#FEBC2E]"></span><span class="w-2.5 h-2.5 rounded-full bg-[#28C840]"></span>
+                  <span class="ml-2 font-label-md text-label-md text-text-secondary uppercase tracking-wider">n8n + UiPath workflow</span>
+                </div>
+                <div class="flex flex-col gap-3">
+            <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)]">
+              <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center text-white" style="background:linear-gradient(135deg,#34c759,#30b350);">
+                <span class="material-symbols-outlined text-[22px]" style="font-variation-settings:'FILL' 1;">upload_file</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-body-md text-body-md font-semibold text-on-surface leading-tight">Google Form</p>
+                <p class="font-body-sm text-body-sm text-text-secondary">Member uploads the transfer proof</p>
+              </div>
+            </div>
+            <div class="flex justify-center -my-1"><span class="material-symbols-outlined text-[20px] text-primary/50">south</span></div>
+            <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)]">
+              <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center text-white" style="background:linear-gradient(135deg,#af52de,#8e3cc4);">
+                <span class="material-symbols-outlined text-[22px]" style="font-variation-settings:'FILL' 1;">auto_awesome</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-body-md text-body-md font-semibold text-on-surface leading-tight">Gemini AI</p>
+                <p class="font-body-sm text-body-sm text-text-secondary">Extracts amount, date, time, recipient</p>
+              </div>
+            </div>
+            <div class="flex justify-center -my-1"><span class="material-symbols-outlined text-[20px] text-primary/50">south</span></div>
+            <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)]">
+              <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center text-white" style="background:linear-gradient(135deg,#0058bd,#2771df);">
+                <span class="material-symbols-outlined text-[22px]" style="font-variation-settings:'FILL' 1;">rule</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-body-md text-body-md font-semibold text-on-surface leading-tight">Rule validation</p>
+                <p class="font-body-sm text-body-sm text-text-secondary">Dues, fines, proof age, duplicates</p>
+              </div>
+            </div>
+            <div class="flex justify-center -my-1"><span class="material-symbols-outlined text-[20px] text-primary/50">south</span></div>
+            <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)]">
+              <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center text-white" style="background:linear-gradient(135deg,#34c759,#248a3d);">
+                <span class="material-symbols-outlined text-[22px]" style="font-variation-settings:'FILL' 1;">table_chart</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-body-md text-body-md font-semibold text-on-surface leading-tight">Google Sheets recap</p>
+                <p class="font-body-sm text-body-sm text-text-secondary">Valid proofs update the recap instantly</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)]">
+              <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center text-white" style="background:linear-gradient(135deg,#32ade6,#0a84ff);">
+                <span class="material-symbols-outlined text-[22px]" style="font-variation-settings:'FILL' 1;">send</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-body-md text-body-md font-semibold text-on-surface leading-tight">Telegram review</p>
+                <p class="font-body-sm text-body-sm text-text-secondary">Treasurer decides: approve, re-upload, reject, manual</p>
+              </div>
+            </div>
+            <div class="flex justify-center -my-1"><span class="material-symbols-outlined text-[20px] text-primary/50">south</span></div>
+            <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)]">
+              <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center text-white" style="background:linear-gradient(135deg,#ff9f0a,#ff6b00);">
+                <span class="material-symbols-outlined text-[22px]" style="font-variation-settings:'FILL' 1;">smart_toy</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-body-md text-body-md font-semibold text-on-surface leading-tight">UiPath REFramework</p>
+                <p class="font-body-sm text-body-sm text-text-secondary">Monthly reminders and reconciliation report</p>
+              </div>
+            </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
         <article class="glass-panel md:col-span-6 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
           <div class="flex items-center gap-stack-md">
             <div class="w-12 h-12 shrink-0 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
@@ -872,15 +969,15 @@
         <article class="glass-panel md:col-span-6 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
           <div class="flex items-center gap-stack-md">
             <div class="w-12 h-12 shrink-0 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
-              <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">payments</span>
+              <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">deployed_code</span>
             </div>
             <div>
-              <h2 class="font-headline-md text-headline-md text-on-surface">Uang Kas ANL Automation</h2>
-              <p class="font-body-sm text-body-sm text-primary font-semibold">ANL · Treasurer</p>
+              <h2 class="font-headline-md text-headline-md text-on-surface">Microservices Final Project</h2>
+              <p class="font-body-sm text-body-sm text-primary font-semibold">Telkom University · Theme 5: F&amp;B</p>
             </div>
           </div>
-          <p class="font-body-md text-body-md text-text-secondary leading-relaxed">n8n workflow that verifies treasury payment proofs submitted through Google Forms and Sheets, using Gemini and Telegram notifications.</p>
-          <div class="flex flex-wrap gap-2 mt-auto"><span class="chip">n8n</span><span class="chip">Google Sheets</span><span class="chip">Gemini</span><span class="chip">Telegram</span></div>
+          <p class="font-body-md text-body-md text-text-secondary leading-relaxed">University final project building a microservices-based application for the Food &amp; Beverage theme.</p>
+          <div class="flex flex-wrap gap-2 mt-auto"><span class="chip">Microservices</span><span class="chip">Docker</span></div>
         </article>
       </div>
     </main>
