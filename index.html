@@ -249,7 +249,9 @@
       display: none;
     }
     .page-section.active {
-      display: block;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
       animation: pageFadeIn 0.25s ease;
     }
     @keyframes pageFadeIn {
@@ -536,18 +538,13 @@
               </h2>
               <p
                 class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg leading-relaxed max-w-2xl text-pretty">
-                Final-year Telecommunications Engineering student at <strong class="text-on-surface">Telkom University</strong> (GPA: 3.58/4.00) with
-                hands-on experience as a <strong class="text-on-surface">DevOps Engineer Intern</strong> — managing Linux servers,
-                CI/CD pipelines, Docker &amp; Kubernetes, and security testing. Certified in
-                <strong class="text-on-surface">Huawei HCIA Cloud &amp; Datacom</strong> and <strong class="text-on-surface">Cisco CCNA</strong>.
-                Proven leader who has managed IDR 21.6M budgets, mentored 10+ engineers, and coordinated
-                events with 200+ participants across ANL, AIESEC, and SEARCH Telkom University.
+                Final-year Telecommunications Engineering student at <strong class="text-on-surface">Telkom University</strong> (GPA: 3.58/4.00), specializing in cloud infrastructure, CI/CD automation and DevSecOps. Former <strong class="text-on-surface">DevOps Engineer Intern</strong> who built observability stacks and Jenkins pipelines, hardened Linux servers, and ran load and security tests. Holds <strong class="text-on-surface">13 certifications</strong> from Huawei and Cisco, and serves as ANL's Head Treasurer managing an IDR 21.6M budget.
               </p>
               <!-- Action Buttons -->
               <div class="flex flex-col sm:flex-row items-center gap-stack-md mt-4">
                 <!-- Primary Button -->
-                <button onclick="navigateTo('experience')" class="w-full sm:w-auto px-8 py-3 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:bg-surface-tint transition-all duration-300 ease-in-out hover:shadow-[0_4px_12px_rgba(0,88,189,0.3)] flex items-center justify-center gap-2">
-  View Experience
+                <button onclick="navigateTo('projects')" class="w-full sm:w-auto px-8 py-3 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:bg-surface-tint transition-all duration-300 ease-in-out hover:shadow-[0_4px_12px_rgba(0,88,189,0.3)] flex items-center justify-center gap-2">
+  View Projects
   <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
 </button>
                 <!-- Secondary Glass Button -->
@@ -559,6 +556,25 @@
             </div>
           </div>
         </div>
+        <!-- Highlights -->
+        <div class="mt-stack-lg grid grid-cols-2 md:grid-cols-4 gap-4 relative z-10">
+          <div class="rounded-2xl px-5 py-4 bg-white/70 backdrop-blur border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1 text-center md:text-left">
+            <span class="text-[28px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">13</span>
+            <span class="font-body-sm text-body-sm text-text-secondary">professional certifications</span>
+          </div>
+          <div class="rounded-2xl px-5 py-4 bg-white/70 backdrop-blur border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1 text-center md:text-left">
+            <span class="text-[28px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">975</span>
+            <span class="font-body-sm text-body-sm text-text-secondary">concurrent users in k6 load tests</span>
+          </div>
+          <div class="rounded-2xl px-5 py-4 bg-white/70 backdrop-blur border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1 text-center md:text-left">
+            <span class="text-[28px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">59 → 80+</span>
+            <span class="font-body-sm text-body-sm text-text-secondary">Lynis server hardening index</span>
+          </div>
+          <div class="rounded-2xl px-5 py-4 bg-white/70 backdrop-blur border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1 text-center md:text-left">
+            <span class="text-[28px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">IDR 21.6M</span>
+            <span class="font-body-sm text-body-sm text-text-secondary">lab budget managed as Head Treasurer</span>
+          </div>
+        </div>
         <!-- Tech Stack Pills (Floating outside widget) -->
         <div class="mt-stack-lg flex flex-wrap items-center justify-center gap-stack-sm md:gap-stack-md relative z-10">
           <span class="text-on-surface-variant font-label-md text-label-md mr-2">Core Tech:</span>
@@ -566,6 +582,7 @@
           <span class="px-4 py-1.5 rounded-full bg-surface-container-highest border border-glass-border text-on-surface font-label-md text-label-md shadow-sm">DevOps</span>
           <span class="px-4 py-1.5 rounded-full bg-surface-container-highest border border-glass-border text-on-surface font-label-md text-label-md shadow-sm">Security</span>
           <span class="px-4 py-1.5 rounded-full bg-surface-container-highest border border-glass-border text-on-surface font-label-md text-label-md shadow-sm">5G Networks</span>
+          <span class="px-4 py-1.5 rounded-full bg-surface-container-highest border border-glass-border text-on-surface font-label-md text-label-md shadow-sm">Automation</span>
         </div>
       </section>
     </main>
