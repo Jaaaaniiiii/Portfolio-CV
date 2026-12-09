@@ -614,133 +614,98 @@
       <span class="emoji-float-exp text-3xl" style="top: 10%; left: 40%; animation-delay: 3s;">✨</span>
       <span class="emoji-float-exp text-4xl" style="top: 90%; left: 50%; animation-delay: 4s;">🚀</span>
     </div>
-    <main
-      class="flex-grow max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter py-section-gap"
+    <main class="flex-grow pb-section-gap px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto w-full relative z-10"
       style="padding-top: 120px;">
-      <div class="col-span-1 lg:col-span-12 mb-stack-lg text-center md:text-left">
-        <h1 class="font-headline-xl text-headline-xl text-on-surface mb-stack-sm">Journey &amp; Milestones</h1>
-        <p class="font-body-lg text-body-lg text-text-secondary">Academic foundation and professional experience.</p>
-      </div>
-      <div class="col-span-1 lg:col-span-7 flex flex-col gap-stack-lg">
-        <div class="flex items-center gap-3 mb-stack-sm">
-          <div class="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center">
-            <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings:'FILL' 1;">work_history</span>
-          </div>
-          <h2 class="font-headline-lg text-headline-lg text-on-surface">Work Experience</h2>
-        </div>
-        <div class="glass-panel p-stack-lg transition-transform hover:-translate-y-1 duration-300">
-          <div class="flex justify-between items-start mb-stack-md flex-wrap gap-stack-sm">
-            <div>
-              <div class="flex items-center gap-2 mb-1">
-                <span class="text-lg">⚙️</span>
-                <h3 class="font-headline-md text-headline-md text-primary">DevOps Engineer Intern</h3>
+      <header class="mb-section-gap text-center md:text-left">
+        <h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface mb-stack-sm" style="letter-spacing:-0.02em;">Experience</h1>
+        <p class="font-body-lg text-body-lg text-text-secondary max-w-2xl">Professional experience and academic foundation.</p>
+      </header>
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-min">
+        <article class="glass-panel md:col-span-12 overflow-hidden relative">
+          <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full blur-3xl pointer-events-none" style="background:rgba(0,88,189,0.12);"></div>
+          <div class="absolute -bottom-28 right-0 w-80 h-80 rounded-full blur-3xl pointer-events-none" style="background:rgba(175,82,222,0.10);"></div>
+          <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-gutter p-stack-lg md:p-[48px] items-center">
+            <div class="lg:col-span-7 flex flex-col gap-stack-md">
+              <div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[12px] font-semibold text-white" style="background:linear-gradient(135deg,#0058bd,#2771df);"><span class="material-symbols-outlined text-[14px]" style="font-variation-settings:'FILL' 1;">work</span>Latest Role</span><span class="chip">Jun – Sep 2026</span></div>
+              <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface" style="letter-spacing:-0.02em;">DevOps Engineer Intern</h2>
+              <p class="font-body-lg text-body-lg text-primary font-semibold -mt-2">PT Teknologi Nirmala Olah Daya Informasi — Techno Infinity</p>
+              <ul class="flex flex-col gap-3 mt-1">
+                <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]" style="font-variation-settings:'FILL' 1;">monitoring</span><span class="font-body-md text-body-md text-on-surface"><strong>Observability &amp; CI/CD:</strong> built a centralized monitoring stack (Grafana, Prometheus, Node Exporter, Grafana Alloy) with Telegram alerting, and automated deployments with Jenkins pipelines and Docker.</span></li>
+                <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]" style="font-variation-settings:'FILL' 1;">shield_lock</span><span class="font-body-md text-body-md text-on-surface"><strong>Server hardening:</strong> configured UFW, SSH and Fail2Ban, plus Nginx reverse proxy and ModSecurity WAF. Lynis audits raised the hardening index from 59 to 80+.</span></li>
+                <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]" style="font-variation-settings:'FILL' 1;">speed</span><span class="font-body-md text-body-md text-on-surface"><strong>Load testing:</strong> enterprise-grade tests on a staging SaaS app with Grafana k6, up to 975 concurrent virtual users.</span></li>
+                <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]" style="font-variation-settings:'FILL' 1;">bug_report</span><span class="font-body-md text-body-md text-on-surface"><strong>Security testing:</strong> OWASP Top 10-aligned assessment with Burp Suite, reporting session management, broken access control and SSO token replay issues.</span></li>
+              </ul>
+              <div class="flex flex-wrap gap-2 mt-1"><span class="chip">Linux</span><span class="chip">Jenkins</span><span class="chip">Docker</span><span class="chip">Grafana</span><span class="chip">Prometheus</span><span class="chip">Grafana k6</span><span class="chip">Burp Suite</span><span class="chip">ModSecurity</span></div>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="grid grid-cols-2 gap-4 rounded-[28px] p-5 md:p-6 border border-white shadow-[0_8px_40px_rgba(0,88,189,0.10)]" style="background:linear-gradient(160deg,rgba(234,242,255,0.95) 0%,rgba(255,255,255,0.9) 55%,rgba(243,232,255,0.8) 100%);">
+                <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1">
+                  <span class="text-[32px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">975</span>
+                  <span class="font-body-sm text-body-sm text-text-secondary">concurrent virtual users in load tests</span>
+                </div>
+                <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1">
+                  <span class="text-[32px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">59 → 80+</span>
+                  <span class="font-body-sm text-body-sm text-text-secondary">Lynis hardening index</span>
+                </div>
+                <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1">
+                  <span class="text-[32px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">4</span>
+                  <span class="font-body-sm text-body-sm text-text-secondary">areas: observability, CI/CD, security, performance</span>
+                </div>
+                <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1">
+                  <span class="text-[32px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">OWASP</span>
+                  <span class="font-body-sm text-body-sm text-text-secondary">Top 10-aligned pentesting</span>
+                </div>
               </div>
-              <p class="font-body-lg text-body-lg text-on-surface font-semibold">PT Teknologi Nirmala Olah Daya Informasi</p>
             </div>
           </div>
-          <p class="font-body-md text-body-md text-text-secondary mb-stack-md leading-relaxed">
-            Engineered centralized observability (Grafana/Prometheus) and automated CI/CD pipelines using Jenkins and Docker. 
-            Strengthened infrastructure security, raising the Lynis hardening score to 80+ and configuring ModSecurity WAF. 
-            Executed enterprise load testing (975 VUs) via Grafana k6, and conducted OWASP-aligned pentesting using Burp Suite to mitigate critical access control and session vulnerabilities.
-          </p>
-          <div class="flex flex-wrap gap-stack-sm mt-stack-md">
-            <span class="chip">Linux</span>
-            <span class="chip">CI/CD (Jenkins)</span>
-            <span class="chip">Docker</span>
-            <span class="chip">Kubernetes</span>
-            <span class="chip">Monitoring (Grafana)</span>
-            <span class="chip">Performance Testing (K6)</span>
-            <span class="chip">AppSec (Burpsuite)</span>
-          </div>
-        </div>
-        <div class="glass-panel p-stack-lg transition-transform hover:-translate-y-1 duration-300">
-          <div class="flex justify-between items-start mb-stack-md flex-wrap gap-stack-sm">
-            <div>
-              <div class="flex items-center gap-2 mb-1">
-                <span class="text-lg">🎯</span>
-                <h3 class="font-headline-md text-headline-md text-primary">Brand Ambassador</h3>
+        </article>
+        <article class="glass-panel md:col-span-6 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#0a84ff,#32ade6);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">hub</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Research Assistant</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Adaptive Network Laboratory (ANL) — Telkom University</p>
               </div>
-              <p class="font-body-lg text-body-lg text-on-surface font-semibold">blu by BCA Digital</p>
+            </div>
+            <span class="chip shrink-0">Sep 2023 – Present</span>
+          </div>
+          <ul class="flex flex-col gap-2.5">
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Cloud Native and Kubernetes/5G infrastructure research, supporting cross-lab collaboration and scientific paper publications.</span></li>
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Maintained technical guides and experiment reports for reproducible findings.</span></li>
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Joined an industry visit to CTI Group Jakarta.</span></li>
+          </ul>
+        </article>
+        <article class="glass-panel md:col-span-6 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#ff9f0a,#ff6b00);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">campaign</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">BluAmbassador</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">blu by BCA Digital — Regional Bandung Batch 2</p>
+              </div>
+            </div>
+            <span class="chip shrink-0">Jun 2026 – Present</span>
+          </div>
+          <ul class="flex flex-col gap-2.5">
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Represent blu by BCA Digital as campus brand ambassador in Bandung, driving product awareness and engagement among students.</span></li>
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Joined skill-development workshops such as Content Creator Class and Public Speaking Class.</span></li>
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Part of structured ambassador activities, including a company visit to BCA Digital headquarters.</span></li>
+          </ul>
+        </article>
+        <article class="glass-panel md:col-span-12 overflow-hidden relative">
+          <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-gutter p-stack-lg md:p-[48px] items-center">
+            <div class="lg:col-span-5 flex flex-col gap-stack-md">
+              <div class="flex items-center gap-stack-md"><div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#af52de,#8e3cc4);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">school</span></div><div><h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Telkom University</h2><p class="font-body-sm text-body-sm text-text-secondary">Bandung, West Java · Sep 2023 – Sep 2027 (Expected)</p></div></div>
+              <p class="font-body-lg text-body-lg text-on-surface font-semibold">Bachelor of Science, Telecommunications Engineering</p>
+              <div class="inline-flex items-baseline gap-2 px-5 py-3 rounded-2xl bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] w-fit"><span class="text-[32px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">3.58</span><span class="font-body-sm text-body-sm text-text-secondary">/ 4.00 GPA</span></div>
+            </div>
+            <div class="lg:col-span-7">
+              <p class="font-label-md text-label-md text-text-secondary uppercase tracking-wider mb-3">Academic focus</p>
+              <div class="flex flex-wrap gap-2"><span class="skill-pill">Broadband access &amp; core networks</span><span class="skill-pill">Mobile network planning</span><span class="skill-pill">Satellite network planning</span><span class="skill-pill">Terrestrial network planning</span><span class="skill-pill">Cybersecurity &amp; Network Virtualization</span><span class="skill-pill">High-performance data communication</span><span class="skill-pill">Cloud &amp; Edge Computing</span><span class="skill-pill">Future internet networks</span><span class="skill-pill">Advanced transmission technologies</span><span class="skill-pill">Network &amp; technology integration</span></div>
             </div>
           </div>
-          <p class="font-body-md text-body-md text-text-secondary mb-stack-md leading-relaxed">
-            Drove campus brand awareness and user engagement strategies for digital banking solutions. Facilitated and
-            organized workshops focusing on Content Creation and Public Speaking to empower students and enhance digital
-            literacy. Actively managed community relationships to build a positive brand image.
-          </p>
-          <div class="flex flex-wrap gap-stack-sm mt-stack-md">
-            <span class="chip">Brand Awareness</span>
-            <span class="chip">User Engagement</span>
-            <span class="chip">Public Speaking</span>
-            <span class="chip">Financial literacy</span>
-            <span class="chip">Content Creator</span>
-          </div>
-        </div>
-      </div>
-      <div class="col-span-1 lg:col-span-5 flex flex-col gap-stack-lg mt-section-gap lg:mt-0">
-        <div class="flex items-center gap-3 mb-stack-sm">
-          <div class="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center">
-            <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings:'FILL' 1;">school</span>
-          </div>
-          <h2 class="font-headline-lg text-headline-lg text-on-surface">Education</h2>
-        </div>
-        <div class="glass-panel p-stack-lg h-full">
-          <div class="mb-stack-lg">
-            <h3 class="font-headline-md text-headline-md text-primary mb-stack-sm">Telkom University</h3>
-            <p class="font-body-md text-body-md text-text-secondary font-semibold">Sep 2023 - Sep 2027</p>
-            <div class="mt-stack-sm p-stack-md bg-white/40 rounded-lg border border-glass-border">
-              <p class="font-body-lg text-body-lg text-on-surface font-bold">Bachelor of Science, Telecommunications
-                Engineering</p>
-              <p class="font-body-md text-body-md text-primary mt-1">GPA: 3.58 / 4.00</p>
-            </div>
-          </div>
-          <div>
-            <h4 class="font-label-md text-label-md text-text-secondary uppercase tracking-wider mb-stack-md">Academic
-              Focus</h4>
-            <ul class="space-y-stack-sm">
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Broadband telecommunications access and core networks</span>
-              </li>
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Mobile network planning and optimization</span>
-              </li>
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Satellite network planning and optimization</span>
-              </li>
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Terrestrial network planning and optimization</span>
-              </li>
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Cybersecurity and Network Virtualization</span>
-              </li>
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Efficient, high-performance data communication networks</span>
-              </li>
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Cloud and Edge Computing</span>
-              </li>
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Development of future internet networks</span>
-              </li>
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Development of advanced transmission technologies and systems</span>
-              </li>
-              <li class="flex items-start gap-stack-sm">
-                <span class="material-symbols-outlined text-primary mt-0.5 text-base" style="font-variation-settings:'FILL' 1;">check_circle</span>
-                <span class="font-body-md text-body-md text-on-surface">Network and technology integration</span>
-              </li>
-            </ul>
-          </div>
-        </div>
+        </article>
       </div>
     </main>
     <footer class="w-full py-stack-lg glass-footer mt-auto">
@@ -1011,86 +976,97 @@
       <div class="absolute top-[60%] left-[45%] text-6xl animate-drift-slow">🤝</div>
       <div class="absolute top-[80%] right-[25%] text-7xl animate-drift">🌐</div>
     </div>
-    <main class="flex-grow px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto w-full relative z-10"
-      style="padding-top: 120px; padding-bottom: 80px;">
+    <main class="flex-grow pb-section-gap px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto w-full relative z-10"
+      style="padding-top: 120px;">
       <header class="mb-section-gap text-center md:text-left">
-        <h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface mb-stack-sm">
-          Organizational Impact</h1>
-        <p class="font-body-lg text-body-lg text-text-secondary max-w-2xl">A history of leadership, technical
-          mentorship, and event coordination across various university networks.</p>
+        <h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface mb-stack-sm" style="letter-spacing:-0.02em;">Organizations</h1>
+        <p class="font-body-lg text-body-lg text-text-secondary max-w-2xl">Leadership, technical mentorship and event coordination across university communities.</p>
       </header>
       <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-min">
-        <article
-          class="glass-panel col-span-1 md:col-span-12 p-stack-lg md:p-[48px] flex flex-col gap-stack-lg">
-          <div class="flex items-center gap-stack-md pb-stack-md border-b border-glass-border">
-            <div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
-              <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lan</span>
+        <article class="glass-panel md:col-span-12 overflow-hidden relative">
+          <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full blur-3xl pointer-events-none" style="background:rgba(0,88,189,0.12);"></div>
+          <div class="absolute -bottom-28 right-0 w-80 h-80 rounded-full blur-3xl pointer-events-none" style="background:rgba(175,82,222,0.10);"></div>
+          <div class="relative flex flex-col gap-stack-lg p-stack-lg md:p-[48px]">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-stack-md">
+              <div class="flex items-center gap-stack-md"><div class="w-14 h-14 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#0058bd,#2771df);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">lan</span></div>
+                <div><div class="flex flex-wrap items-center gap-2 mb-1"><span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[12px] font-semibold text-white" style="background:linear-gradient(135deg,#0058bd,#2771df);"><span class="material-symbols-outlined text-[14px]" style="font-variation-settings:'FILL' 1;">star</span>Primary Organization</span></div>
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Adaptive Network Laboratory (ANL)</h2>
+                <p class="font-body-sm text-body-sm text-text-secondary">Telkom University · Sep 2023 – Present</p></div>
+              </div>
+              <div class="flex flex-wrap gap-x-10 gap-y-4">
+            <div class="flex flex-col"><span class="text-[28px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">6</span><span class="font-body-sm text-body-sm text-text-secondary mt-1">roles held</span></div>
+            <div class="flex flex-col"><span class="text-[28px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">IDR 21.6M</span><span class="font-body-sm text-body-sm text-text-secondary mt-1">budget managed</span></div>
+            <div class="flex flex-col"><span class="text-[28px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">55</span><span class="font-body-sm text-body-sm text-text-secondary mt-1">members in community</span></div>
+            <div class="flex flex-col"><span class="text-[28px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">5</span><span class="font-body-sm text-body-sm text-text-secondary mt-1">internal events run</span></div>
+              </div>
             </div>
-            <div>
-              <h2 class="font-headline-md text-headline-md text-on-surface">Adaptive Network Laboratory (ANL)</h2>
-              <span class="font-label-md text-label-md text-text-secondary">Telkom University</span>
-            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-3 transition-transform hover:-translate-y-0.5 duration-300">
+            <div class="flex items-center justify-between gap-3"><div class="w-10 h-10 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#34c759,#248a3d);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">payments</span></div><span class="chip">Jun 2025 – Present</span></div>
+            <h3 class="font-body-md text-body-md font-semibold text-on-surface leading-snug">Head Treasurer</h3>
+            <p class="font-body-sm text-body-sm text-text-secondary leading-relaxed">Oversees the IDR 21.6M operational budget, prepares RAK/RAB proposals per division and produces financial reports after every event.</p>
           </div>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-stack-lg">
-            <div class="flex flex-col gap-stack-sm">
-              <h3 class="font-body-md text-body-md font-semibold text-primary">Head Treasurer</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant">Managed an IDR 21.6M budget, ensuring
-                accurate financial reporting and optimized resource allocation for laboratory operations.</p>
-            </div>
-            <div class="flex flex-col gap-stack-sm">
-              <h3 class="font-body-md text-body-md font-semibold text-primary">Research Assistant</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant">Focused on Cloud Native architectures,
-                Kubernetes orchestration, and emerging 5G networking technologies.</p>
-            </div>
-            <div class="flex flex-col gap-stack-sm">
-              <h3 class="font-body-md text-body-md font-semibold text-primary">Mentor &amp; Head Coordinator</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant">Led technical training on Docker (Adinusa)
-                &amp; Django (Udemy). Guided project teams developing Apotek Web Dev &amp; SDN Management Systems.</p>
-            </div>
-            <div class="flex flex-col gap-stack-sm">
-              <h3 class="font-body-md text-body-md font-semibold text-primary">Python Instructor</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant">Designed and delivered specialized Python
-                programming sessions tailored for telecommunications engineering students.</p>
-            </div>
-            <div class="flex flex-col gap-stack-sm lg:col-span-2">
-              <h3 class="font-body-md text-body-md font-semibold text-primary">People Division Member</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant">Acted as Master of Ceremonies (MC) for key
-                events and successfully managed the planning and execution of 5 internal laboratory events.</p>
-            </div>
+          <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-3 transition-transform hover:-translate-y-0.5 duration-300">
+            <div class="flex items-center justify-between gap-3"><div class="w-10 h-10 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#0a84ff,#32ade6);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">science</span></div><span class="chip">Sep 2023 – Present</span></div>
+            <h3 class="font-body-md text-body-md font-semibold text-on-surface leading-snug">Research Assistant</h3>
+            <p class="font-body-sm text-body-sm text-text-secondary leading-relaxed">Cloud Native and Kubernetes/5G research, technical documentation and support for scientific paper publications.</p>
           </div>
-        </article>
-        <article
-          class="glass-panel col-span-1 md:col-span-6 p-stack-lg flex flex-col gap-stack-md h-full">
-          <div class="flex items-center gap-stack-md pb-stack-sm border-b border-glass-border">
-            <div
-              class="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center text-on-secondary-container">
-              <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">public</span>
-            </div>
-            <h2 class="font-headline-md text-body-lg font-bold text-on-surface">AIESEC</h2>
+          <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-3 transition-transform hover:-translate-y-0.5 duration-300">
+            <div class="flex items-center justify-between gap-3"><div class="w-10 h-10 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#af52de,#8e3cc4);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">groups</span></div><span class="chip">Jan 2025 – Mar 2026</span></div>
+            <h3 class="font-body-md text-body-md font-semibold text-on-surface leading-snug">NetDevelopment Mentor &amp; Head Coordinator</h3>
+            <p class="font-body-sm text-body-sm text-text-secondary leading-relaxed">Coordinated Docker and Django modules for recruitment, mentored final project teams (Apotek Web and SDN Network Management) and evaluated deliverables.</p>
           </div>
-          <div>
-            <h3 class="font-body-md text-body-md font-semibold text-primary mb-stack-sm">Future Leaders Summer Peak PIC
-              Final Project</h3>
-            <p class="font-body-sm text-body-sm text-on-surface-variant">Led a diverse 10-member team through a
-              comprehensive Food &amp; Beverage revitalization case study. Utilized Notion extensively for project
-              management and thorough documentation.</p>
+          <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-3 transition-transform hover:-translate-y-0.5 duration-300">
+            <div class="flex items-center justify-between gap-3"><div class="w-10 h-10 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#ff9f0a,#ff6b00);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">terminal</span></div><span class="chip">Oct 2024 – Jan 2026</span></div>
+            <h3 class="font-body-md text-body-md font-semibold text-on-surface leading-snug">NetSchool Python Instructor &amp; Mentor</h3>
+            <p class="font-body-sm text-body-sm text-text-secondary leading-relaxed">Taught Python from fundamentals to data visualization and network simulation for networking use cases.</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-3 transition-transform hover:-translate-y-0.5 duration-300">
+            <div class="flex items-center justify-between gap-3"><div class="w-10 h-10 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#ff375f,#d6204a);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">celebration</span></div><span class="chip">Jul 2024 – Jun 2025</span></div>
+            <h3 class="font-body-md text-body-md font-semibold text-on-surface leading-snug">People Division Member</h3>
+            <p class="font-body-sm text-body-sm text-text-secondary leading-relaxed">Ran 5 internal events for 55 members and served as MC for Open Mind ANL 2024 and Closing NetSchool ANL 2024.</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-white/80 border border-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] flex flex-col gap-3 transition-transform hover:-translate-y-0.5 duration-300">
+            <div class="flex items-center justify-between gap-3"><div class="w-10 h-10 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#ffcc00,#ff9f0a);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">emoji_events</span></div><span class="chip">Jan – Jun 2024</span></div>
+            <h3 class="font-body-md text-body-md font-semibold text-on-surface leading-snug">NetDevelopment Participant</h3>
+            <p class="font-body-sm text-body-sm text-text-secondary leading-relaxed">Reviewed SDN and NDN research papers; built a Django and Docker web app that won Best Project Team.</p>
+          </div>
+            </div>
           </div>
         </article>
-        <article
-          class="glass-panel col-span-1 md:col-span-6 p-stack-lg flex flex-col gap-stack-md h-full">
-          <div class="flex items-center gap-stack-md pb-stack-sm border-b border-glass-border">
-            <div
-              class="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center text-on-secondary-container">
-              <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">record_voice_over</span>
+        <article class="glass-panel md:col-span-6 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#0a84ff,#5e5ce6);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">public</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">AIESEC</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Future Leaders Summer Peak (AFL 2024) · Final Project PIC</p>
+              </div>
             </div>
-            <h2 class="font-headline-md text-body-lg font-bold text-on-surface">SEARCH Telkom University</h2>
+            <span class="chip shrink-0">Feb – Jun 2024</span>
           </div>
-          <div>
-            <h3 class="font-body-md text-body-md font-semibold text-primary mb-stack-sm">Webinar Committee</h3>
-            <p class="font-body-sm text-body-sm text-on-surface-variant">Organized and executed 2 major online webinars,
-              successfully coordinating logistics and marketing to attract and manage over 200 participants per event.
-            </p>
+          <ul class="flex flex-col gap-2.5">
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Completed a 5-month leadership program centered on SDG 8, Decent Work and Economic Growth.</span></li>
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Led a 10-member team as PIC for a product revitalization case study of an outdated F&amp;B concept.</span></li>
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Delivered full project documentation in Notion: rollout plan, RACI and timeline dashboard.</span></li>
+          </ul>
+        </article>
+        <article class="glass-panel md:col-span-6 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#ff9f0a,#ff6b00);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">record_voice_over</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">SEARCH Telkom University</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Webinar Committee · Documentation &amp; Publication</p>
+              </div>
+            </div>
+            <span class="chip shrink-0">Oct – Nov 2023</span>
           </div>
+          <ul class="flex flex-col gap-2.5">
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Organized 2 educational webinars with 200+ combined participants, managing documentation and event records.</span></li>
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Supported a social media campaign that contributed to a 12% increase in event attendance.</span></li>
+            <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-primary mt-0.5 text-[18px]" style="font-variation-settings:'FILL' 1;">check_circle</span><span class="font-body-md text-body-md text-text-secondary">Created promotional visuals and copy that improved media coverage by up to 12%.</span></li>
+          </ul>
         </article>
       </div>
     </main>
@@ -1116,139 +1092,119 @@
      PAGE 4 — SKILLS
      ============================================================ -->
   <div id="page-skills" class="page-section">
-    <div class="fixed inset-0 overflow-hidden pointer-events-none z-0 select-none opacity-20">
-      <div class="absolute top-[15%] left-[5%] text-7xl animate-bounce"
-        style="animation-duration: 8s; animation-timing-function: ease-in-out;">🛠️</div>
-      <div class="absolute top-[40%] left-[12%] text-5xl animate-bounce"
-        style="animation-duration: 12s; animation-delay: -2s; animation-timing-function: ease-in-out;">💡</div>
-      <div class="absolute top-[70%] left-[8%] text-6xl animate-bounce"
-        style="animation-duration: 10s; animation-delay: -5s; animation-timing-function: ease-in-out;">📊</div>
-      <div class="absolute top-[20%] right-[10%] text-7xl animate-bounce"
-        style="animation-duration: 9s; animation-delay: -1s; animation-timing-function: ease-in-out;">🚀</div>
-      <div class="absolute top-[55%] right-[15%] text-4xl animate-bounce"
-        style="animation-duration: 11s; animation-delay: -3s; animation-timing-function: ease-in-out;">✨</div>
-      <div class="absolute top-[85%] right-[5%] text-6xl animate-bounce"
-        style="animation-duration: 13s; animation-delay: -7s; animation-timing-function: ease-in-out;">🏆</div>
-      <div class="absolute top-[10%] left-[45%] text-5xl animate-bounce"
-        style="animation-duration: 15s; animation-delay: -4s; animation-timing-function: ease-in-out;">💻</div>
-      <div class="absolute bottom-[10%] left-[30%] text-4xl animate-bounce"
-        style="animation-duration: 14s; animation-delay: -6s; animation-timing-function: ease-in-out;">⚙️</div>
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none select-none opacity-10" aria-hidden="true">
+      <div class="absolute top-[15%] left-[8%] text-6xl animate-drift">🛠️</div>
+      <div class="absolute top-[35%] right-[12%] text-7xl animate-drift-slow">💡</div>
+      <div class="absolute top-[75%] left-[15%] text-6xl animate-drift-reverse">🚀</div>
+      <div class="absolute top-[70%] right-[25%] text-5xl animate-drift">✨</div>
     </div>
-    <main
-      class="flex-grow pb-section-gap px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto w-full relative"
-      style="z-index: 10; padding-top: 120px;">
-      <div class="mb-8">
-        <h1 class="font-headline-xl text-headline-xl text-on-surface mb-4">Skills &amp; Certifications</h1>
-        <p class="font-body-lg text-body-lg text-text-secondary max-w-2xl">A comprehensive overview of technical
-          proficiencies, management capabilities, and professional accreditations.</p>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
-        <section class="glass-panel rounded-[24px] p-8 md:col-span-8 flex flex-col h-full">
-          <div class="flex items-center justify-between mb-8">
-            <div class="flex items-center gap-4">
-              <div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
-                <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">code_blocks</span>
-              </div>
-              <h2 class="font-headline-md text-headline-md text-on-surface">Cloud &amp; Technical</h2>
-            </div>
-          </div>
-          <div class="flex flex-col gap-8 w-full">
-            <div class="flex items-end justify-center gap-4 h-64 relative pt-12">
-              <div class="flex flex-col items-center w-1/3">
-                <span class="text-5xl mb-2">🥈</span>
-                <div
-                  class="bg-white/40 backdrop-blur-md border border-white/50 rounded-t-xl w-full h-24 flex flex-col items-center justify-center p-2 text-center shadow-sm">
-                  <span class="font-bold text-label-md text-on-surface">Load Testing</span>
-                  <span class="text-[10px] text-primary/60 font-bold uppercase bg-secondary-fixed px-2 rounded-full">2nd</span>
-                </div>
-              </div>
-              <div class="flex flex-col items-center w-1/3 relative">
-                <div
-                  class="bg-primary/10 backdrop-blur-lg border-2 border-primary/30 rounded-t-2xl w-full h-40 flex flex-col items-center justify-center p-2 text-center shadow-lg">
-                  <span class="font-bold text-body-md text-on-surface">Linux Admin</span>
-                  <span class="text-label-md text-primary font-bold uppercase bg-tertiary-fixed px-2 rounded-full">GOAT</span>
-                </div>
-                <div class="absolute -top-8 flex gap-2">
-                  <span class="animate-bounce text-3xl">✨</span>
-                  <span class="text-7xl">🏆</span>
-                  <span class="animate-bounce text-3xl">✨</span>
-                </div>
-              </div>
-              <div class="flex flex-col items-center w-1/3">
-                <span class="text-5xl mb-2">🥉</span>
-                <div
-                  class="bg-white/40 backdrop-blur-md border border-white/50 rounded-t-xl w-full h-16 flex flex-col items-center justify-center p-2 text-center shadow-sm">
-                  <span class="font-bold text-label-md text-on-surface">Grafana</span>
-                  <span class="text-[10px] text-primary/30 font-bold uppercase bg-tertiary-container px-2 rounded-full text-on-tertiary">3rd</span>
-                </div>
+    <main class="flex-grow pb-section-gap px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto w-full relative z-10"
+      style="padding-top: 120px;">
+      <header class="mb-section-gap text-center md:text-left">
+        <h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface mb-stack-sm" style="letter-spacing:-0.02em;">Skills</h1>
+        <p class="font-body-lg text-body-lg text-text-secondary max-w-2xl">Technical proficiencies, management capabilities and professional accreditations.</p>
+      </header>
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-min">
+        <article class="glass-panel md:col-span-4 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#0a84ff,#32ade6);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">cloud</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Cloud &amp; Infrastructure</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Servers, containers and scripting</p>
               </div>
             </div>
-            <div class="flex flex-wrap justify-center gap-3">
-              <span class="skill-pill bg-white/60">AppSec 🐍</span>
-              <span class="skill-pill bg-white/60">Docker 🐳</span>
-              <span class="skill-pill bg-white/60">Kubernetes ☸️</span>
-              <span class="skill-pill bg-white/60">Monitoring ☁️</span>
-              <span class="skill-pill bg-white/60">CI/CD 🚀</span>
-              <span class="skill-pill bg-white/60">Performance Testing ⚙️</span>
-            </div>
+            
           </div>
-        </section>
-        <section class="glass-panel rounded-[24px] p-8 md:col-span-4 flex flex-col h-full">
-          <div class="flex items-center gap-4 mb-8">
-            <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
-              <span class="material-symbols-outlined">workspace_premium</span>
+          <div class="flex flex-wrap gap-2 mt-1"><span class="skill-pill">Linux Server Administration</span><span class="skill-pill">Docker</span><span class="skill-pill">Kubernetes</span><span class="skill-pill">Bash Scripting</span><span class="skill-pill">Python</span></div>
+        </article>
+        <article class="glass-panel md:col-span-4 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#ff9f0a,#ff6b00);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">rocket_launch</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">CI/CD &amp; Observability</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Delivery pipelines and monitoring</p>
+              </div>
             </div>
-            <h2 class="font-headline-md text-headline-md text-on-surface">Certifications</h2>
+            
           </div>
-          <div class="flex flex-col gap-4">
-            <div class="p-4 rounded-xl bg-white/40 border border-white/50 backdrop-blur-sm">
-              <h3 class="font-label-md text-label-md text-on-surface mb-1">HCIA Cloud Computing V5.5</h3>
-              <p class="font-body-sm text-body-sm text-text-secondary">Huawei</p>
+          <div class="flex flex-wrap gap-2 mt-1"><span class="skill-pill">Jenkins CI/CD</span><span class="skill-pill">Git</span><span class="skill-pill">Prometheus</span><span class="skill-pill">Grafana</span><span class="skill-pill">Grafana Alloy</span><span class="skill-pill">Node Exporter</span></div>
+        </article>
+        <article class="glass-panel md:col-span-4 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#ff375f,#d6204a);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">shield_lock</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Security</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Hardening, WAF and assessment</p>
+              </div>
             </div>
-            <div class="p-4 rounded-xl bg-white/40 border border-white/50 backdrop-blur-sm">
-              <h3 class="font-label-md text-label-md text-on-surface mb-1">HCIA Datacom V1.0</h3>
-              <p class="font-body-sm text-body-sm text-text-secondary">Huawei</p>
+            
+          </div>
+          <div class="flex flex-wrap gap-2 mt-1"><span class="skill-pill">OWASP Top 10</span><span class="skill-pill">Burp Suite</span><span class="skill-pill">Lynis</span><span class="skill-pill">Fail2Ban</span><span class="skill-pill">UFW</span><span class="skill-pill">ModSecurity</span><span class="skill-pill">Cloudflare</span><span class="skill-pill">Nginx Reverse Proxy</span></div>
+        </article>
+        <article class="glass-panel md:col-span-4 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#34c759,#248a3d);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">speed</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Performance &amp; Networking</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Load testing and network engineering</p>
+              </div>
             </div>
-            <div class="p-4 rounded-xl bg-white/40 border border-white/50 backdrop-blur-sm">
-              <h3 class="font-label-md text-label-md text-on-surface mb-1">CCNA Introduction to Networks</h3>
-              <p class="font-body-sm text-body-sm text-text-secondary">Cisco</p>
+            
+          </div>
+          <div class="flex flex-wrap gap-2 mt-1"><span class="skill-pill">Grafana k6</span><span class="skill-pill">Network Routing &amp; Switching</span><span class="skill-pill">Cisco CCNA</span><span class="skill-pill">5G Networks</span><span class="skill-pill">SDN</span></div>
+        </article>
+        <article class="glass-panel md:col-span-4 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#af52de,#8e3cc4);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">smart_toy</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Automation &amp; AI</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Workflows and agentic automation</p>
+              </div>
             </div>
+            
           </div>
-          <a href="#" onclick="navigateTo('certificates'); return false;" class="mt-auto pt-6 inline-flex items-center gap-1 text-primary font-label-md text-label-md hover:underline">View all 13 certificates <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
-        </section>
-        <section class="glass-panel rounded-[24px] p-8 md:col-span-6 flex flex-col h-full">
-          <div class="flex items-center gap-4 mb-8">
-            <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
-              <span class="material-symbols-outlined">fact_check</span>
+          <div class="flex flex-wrap gap-2 mt-1"><span class="skill-pill">n8n</span><span class="skill-pill">UiPath REFramework</span><span class="skill-pill">Google Gemini API</span><span class="skill-pill">Telegram Bot API</span><span class="skill-pill">Google Workspace</span></div>
+        </article>
+        <article class="glass-panel md:col-span-4 p-stack-lg flex flex-col gap-stack-md relative overflow-hidden">
+          <div class="absolute -top-16 -right-16 w-56 h-56 rounded-full blur-3xl pointer-events-none" style="background:rgba(0,88,189,0.14);"></div>
+          <div class="relative flex flex-col gap-stack-md h-full">
+            <div class="flex items-center gap-stack-md"><div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#0058bd,#2771df);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">workspace_premium</span></div><h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Certifications</h2></div>
+            <div class="flex items-baseline gap-2"><span class="text-[48px] font-bold text-primary leading-none" style="letter-spacing:-0.02em;">13</span><span class="font-body-sm text-body-sm text-text-secondary">professional certifications</span></div>
+            <div class="flex flex-wrap gap-2"><span class="chip">Huawei HCIA ×5</span><span class="chip">HCIP ×2</span><span class="chip">HCIE ×2</span><span class="chip">HCCDA ×3</span><span class="chip">Cisco CCNA</span></div>
+            <a href="#" onclick="navigateTo('certificates'); return false;" class="mt-auto inline-flex items-center gap-1 text-primary font-label-md text-label-md hover:underline">View all certificates <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+          </div>
+        </article>
+        <article class="glass-panel md:col-span-6 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#5e5ce6,#3634a3);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">fact_check</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Project Management</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Planning and financial governance</p>
+              </div>
             </div>
-            <h2 class="font-headline-md text-headline-md text-on-surface">Project Management</h2>
+            
           </div>
-          <div class="flex flex-wrap gap-3 mt-auto">
-            <span class="skill-pill">Planning</span>
-            <span class="skill-pill">Budgeting (RAK/RAB/SOW)</span>
-            <span class="skill-pill">Financial Reporting</span>
-            <span class="skill-pill">Agile</span>
-            <span class="skill-pill">Notion</span>
-            <span class="skill-pill">Google Workspace</span>
-            <span class="skill-pill">MS 365</span>
-          </div>
-        </section>
-        <section class="glass-panel rounded-[24px] p-8 md:col-span-6 flex flex-col h-full">
-          <div class="flex items-center gap-4 mb-8">
-            <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
-              <span class="material-symbols-outlined">psychology</span>
+          <div class="flex flex-wrap gap-2 mt-1"><span class="skill-pill">Planning</span><span class="skill-pill">Budgeting (RAK/RAB/SOW)</span><span class="skill-pill">Financial Reporting</span><span class="skill-pill">Agile/Scrum</span><span class="skill-pill">Notion</span><span class="skill-pill">Google Workspace</span><span class="skill-pill">MS 365</span></div>
+        </article>
+        <article class="glass-panel md:col-span-6 p-stack-lg flex flex-col gap-stack-md transition-transform hover:-translate-y-1 duration-300">
+          <div class="flex items-start justify-between gap-stack-md">
+            <div class="flex items-center gap-stack-md min-w-0">
+              <div class="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-white shadow-[0_4px_14px_rgba(0,0,0,0.12)]" style="background:linear-gradient(135deg,#ff6482,#d6204a);"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">psychology</span></div>
+              <div class="min-w-0">
+                <h2 class="font-headline-md text-headline-md text-on-surface" style="letter-spacing:-0.01em;">Soft Skills</h2>
+                <p class="font-body-sm text-body-sm text-primary font-semibold">Working with people</p>
+              </div>
             </div>
-            <h2 class="font-headline-md text-headline-md text-on-surface">Soft Skills</h2>
+            
           </div>
-          <div class="flex flex-wrap gap-3 mt-auto">
-            <span class="skill-pill">Leadership</span>
-            <span class="skill-pill">Time Management</span>
-            <span class="skill-pill">Critical Thinking</span>
-            <span class="skill-pill">Public Speaking</span>
-            <span class="skill-pill">Documentation</span>
-            <span class="skill-pill">Creativity</span>
-          </div>
-        </section>
+          <div class="flex flex-wrap gap-2 mt-1"><span class="skill-pill">Team Leadership</span><span class="skill-pill">Cross-Functional</span><span class="skill-pill">Problem Solving</span><span class="skill-pill">Critical Thinking</span><span class="skill-pill">Mentoring</span><span class="skill-pill">Time Management</span><span class="skill-pill">Public Speaking</span><span class="skill-pill">Technical Documentation</span><span class="skill-pill">Integrity</span></div>
+        </article>
       </div>
     </main>
     <footer class="w-full py-stack-lg glass-footer mt-auto">
